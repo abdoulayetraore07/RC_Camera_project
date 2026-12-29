@@ -31,14 +31,7 @@ The project focuses on efficient detection algorithms that can run on resource-c
 │── test.py                        # Basic testing script
 │── testall.py                     # Comprehensive testing
 │
-├── Models
-│   │── yolov5n.pt                 # YOLOv5n model (smallest variant)
-│   │── yolov5s.pt                 # YOLOv5s model (small variant)
-│   │── yolov5nu.pt                # YOLOv5nu model (nano ultralytics)
-│   │── yolov5su.pt                # YOLOv5su model (small ultralytics)
-│   │── yolov5nu.torchscript       # TorchScript version of yolov5nu
-│   │── yolov5su.torchscript       # TorchScript version of yolov5su
-│
+├── yolov5n.pt, yolov5s.pt         # YOLOv5 model weights used by camera scripts
 ├── yolov5nu_ncnn_model            # NCNN converted model folder for yolov5nu
 │   │── model_ncnn.py              # Python wrapper for NCNN model
 │   │── model.ncnn.param           # NCNN model parameters
@@ -46,8 +39,11 @@ The project focuses on efficient detection algorithms that can run on resource-c
 │   │── metadata.yaml              # Model metadata
 │
 └── yolov5su_ncnn_model            # NCNN converted model folder for yolov5su
-│── model_ncnn.py              # Python wrapper for NCNN model
-│── model.ncnn.param           # NCNN model parameters
-│── model.ncnn.bin             # NCNN model binary
-│── metadata.yaml              # Model metadata
+    ├── model_ncnn.py              # Python wrapper for NCNN model
+    ├── model.ncnn.param           # NCNN model parameters
+    ├── model.ncnn.bin             # NCNN model binary
+    └── metadata.yaml              # Model metadata
 ```
+
+Generated Python caches and incomplete downloads are ignored. Model weights remain
+in the repository for now because the camera scripts refer to them by local path.
